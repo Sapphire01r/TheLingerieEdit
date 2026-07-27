@@ -5,11 +5,6 @@
       "balance": 2500,
       "note": "VIP用户"
     },
-    "zhangsan": {
-      "name": "张三丰",
-      "balance": 680,
-      "note": ""
-    },
     "lisi": {
       "name": "李思思",
       "balance": 4200,
@@ -29,6 +24,11 @@
       "name": "天天开心",
       "balance": 1008611,
       "note": "天天"
+    },
+    "A203891": {
+      "name": "Martin Ross and Anna",
+      "balance": 1100,
+      "note": "马丁"
     }
   },
   "config": {
